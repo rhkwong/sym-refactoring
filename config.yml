@@ -1,0 +1,24 @@
+name: sym-refactoring
+version: 1.0.0
+description: Safe refactoring patterns and code smell detection
+files:
+  - path: files/README.md
+    dest: .claude/docs/refactoring/README.md
+  - path: files/QUICK_REFERENCE.md
+    dest: .claude/docs/refactoring/QUICK_REFERENCE.md
+  - path: files/CODE_SMELLS.md
+    dest: .claude/docs/refactoring/CODE_SMELLS.md
+  - path: files/REFACTORING_PATTERNS.md
+    dest: .claude/docs/refactoring/REFACTORING_PATTERNS.md
+  - path: files/SAFE_REFACTORING.md
+    dest: .claude/docs/refactoring/SAFE_REFACTORING.md
+instructions:
+  - targets:
+      claude: CLAUDE.md
+      cursor: .cursorrules
+      copilot: .github/copilot-instructions.md
+      default: AGENTS.md
+    content: |
+      ## Refactoring
+
+      When refactoring code, follow `.claude/docs/refactoring/SAFE_REFACTORING.md` for the workflow and `.claude/docs/refactoring/CODE_SMELLS.md` to identify opportunities.
