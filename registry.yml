@@ -1,0 +1,27 @@
+author: rhkwong
+license: MIT
+category: quality
+stability: stable
+tags: [refactoring, code-quality, code-smells, clean-code]
+agents: [claude, cursor, windsurf, copilot]
+languages: [any]
+min_symposia_version: ">=0.5.0"
+
+when_to_use: refactoring code, improving code quality, reducing technical debt
+not_when: greenfield development, quick fixes, performance optimization
+
+scenarios:
+  - clean up a messy module
+  - extract reusable components
+  - simplify complex conditionals
+  - reduce code duplication
+
+problems:
+  - refactoring breaks existing behavior
+  - code smells accumulate over time
+  - no systematic approach to refactoring
+
+depends_on: []
+complements: [sym-tdd]
+conflicts_with: []
+supersedes: null
