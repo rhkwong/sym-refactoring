@@ -1,6 +1,11 @@
 name: sym-refactoring
-version: 1.0.0
+version: 1.1.0
 description: Safe refactoring patterns and code smell detection
+postInstall:
+  message: "Scanning your project for refactoring readiness and code smell candidates."
+  activate:
+    file: files/skills/refactor-setup/SKILL.md
+
 files:
   - path: files/README.md
     dest: .claude/docs/refactoring/README.md
@@ -12,6 +17,8 @@ files:
     dest: .claude/docs/refactoring/REFACTORING_PATTERNS.md
   - path: files/SAFE_REFACTORING.md
     dest: .claude/docs/refactoring/SAFE_REFACTORING.md
+  - path: files/skills/refactor-setup/SKILL.md
+    dest: .claude/skills/refactor-setup/SKILL.md
 instructions:
   - targets:
       claude: CLAUDE.md

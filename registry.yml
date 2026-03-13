@@ -1,25 +1,26 @@
 author: rhkwong
 license: MIT
-category: quality
+category: workflow
+version: 1.1.0
 stability: stable
-tags: [refactoring, code-quality, code-smells, clean-code]
+tags: [refactoring, code-smells, safe-refactoring, cleanup]
 agents: [claude, cursor, windsurf, copilot]
 languages: [any]
 min_symposia_version: ">=0.5.0"
 
-when_to_use: refactoring code, improving code quality, reducing technical debt
-not_when: greenfield development, quick fixes, performance optimization
+when_to_use: refactoring code, cleaning up code smells, improving code structure
+not_when: quick prototyping, one-off scripts, greenfield code with no history
 
 scenarios:
-  - clean up a messy module
-  - extract reusable components
-  - simplify complex conditionals
-  - reduce code duplication
+  - refactor a large function into smaller pieces
+  - clean up a god class with too many responsibilities
+  - extract duplicated code into a shared module
+  - simplify deeply nested conditionals
 
 problems:
-  - refactoring breaks existing behavior
-  - code smells accumulate over time
-  - no systematic approach to refactoring
+  - refactoring breaks things because there are no tests
+  - no systematic approach to identifying what needs refactoring
+  - big-bang refactors that touch too many files at once
 
 depends_on: []
 complements: [sym-tdd]
